@@ -91,7 +91,7 @@ kütüpotm/
 
 ### 2. Projeyi İndirin
 ```bash
-git clone <REPO_URL>
+git clone https://github.com/kerimaalkan/Kutuphane-Otomasyonu.git
 cd kütüpotm
 ```
 
