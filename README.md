@@ -141,3 +141,7 @@ db.password=KENDI_MYSQL_SIFRENIZ
 ---
 
 > **Not:** Kitap kapak görselleri ilk görüntülemede internet üzerinden yüklenir ve `cover_cache/` klasörüne önbelleklenir.
+>
+> ## Geliştiriciler
+- Kerim Alkan — [@kerimaalkan](https://github.com/kerimaalkan)
+- Berre ŞAHİN — [@berresahinn](https://github.com/berresahinn)
